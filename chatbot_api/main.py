@@ -21,7 +21,7 @@ class ChatResponse(BaseModel):
 
 SYSTEM_PROMPT = {
     "role": "system",
-    "content": "You are a helpful AI assistant. You specialize in Flutter, FastAPI and app development."
+    "content": "You are a helpful AI assistant. You specialize in History, Geography and Tourism."
 }
 
 @app.post("/chat", response_model=ChatResponse)

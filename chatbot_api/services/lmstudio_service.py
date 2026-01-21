@@ -2,7 +2,7 @@ import requests
 
 LM_STUDIO_URL = "http://localhost:1234/v1/chat/completions"
 
-def chat_with_lmstudio(messages, temperature=0.6, max_tokens=1000):
+def chat_with_lmstudio(messages, temperature=0.1, max_tokens=1000):
     payload = {
         "model": "phi-3.5-mini-instruct",
         "messages": messages,
